@@ -1,0 +1,21 @@
+[submodule "CXEmulator"]
+	path = CXEmulator
+	url = https://github.com/horsicq/CXEmulator.git
+[submodule "xxemul"]
+	path = xxemul
+	url = https://github.com/horsicq/xxemul.git
+[submodule "xxdebugscript"]
+	path = xxdebugscript
+	url = https://github.com/horsicq/xxdebugscript.git
+[submodule "cdisasm"]
+	path = cdisasm
+	url = https://github.com/horsicq/cdisasm.git
+[submodule "xxfclib"]
+	path = xxfclib
+	url = https://github.com/horsicq/xxfclib.git
+[submodule "xxbyte"]
+	path = xxbyte
+	url = https://github.com/horsicq/xxbyte.git
+[submodule "xxwidgets"]
+	path = xxwidgets
+	url = https://github.com/horsicq/xxwidgets.git

@@ -2,7 +2,8 @@ cmake_minimum_required(VERSION 3.21)
 project(CXMSDOSEmulator VERSION 0.1.0 LANGUAGES C)
 
 include(CTest)
-set(CX_EMULATOR_DIR "${CMAKE_CURRENT_SOURCE_DIR}/../CXEmulator" CACHE PATH "Directory containing the shared CXEmulator front end")
+set(CX_EMULATOR_DIR "${CMAKE_CURRENT_SOURCE_DIR}/CXEmulator" CACHE PATH "Directory containing the shared CXEmulator front end")
+set(CX_RETRO_LIBRARIES "${CMAKE_CURRENT_SOURCE_DIR}" CACHE PATH "Directory containing the shared retro libraries")
 include("${CX_EMULATOR_DIR}/cmake/RetroFrontend.cmake")
 cx_retro_frontends(CXMSDOSEmulator src/guest.c)
 
