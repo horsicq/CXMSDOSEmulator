@@ -12,7 +12,7 @@ Use `CXMSDOSEmulatorTUI` for the terminal interface or `CXMSDOSEmulatorGUI` for 
 
 ## Build and package
 
-In a Git checkout, initialize the included dependencies before building. The Linux GUI requires GTK 3 development headers.
+Initialize the pinned dependencies under `dep/`. The Linux GUI requires GTK 3 development headers.
 
 ```sh
 git submodule update --init --recursive
@@ -20,6 +20,6 @@ cmake -S . -B build -DBUILD_TESTING=OFF
 cmake --build build --config Release
 ```
 
-The maintained source also builds with CXEmulator and `_mylibs/` beside it.
+The maintained layout also works with a sibling `_mylibs/` directory and CXEmulator beside this checkout.
 
 Run `bash packaging/linux.sh` on Linux or `packaging\windows.cmd` on Windows. The archive is written to `release/`.

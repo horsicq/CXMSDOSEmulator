@@ -2,7 +2,7 @@
 set -euo pipefail
 
 here=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
-packager="$here/../CXEmulator/packaging/package.cmake"
+packager="$here/../dep/CXEmulator/packaging/package.cmake"
 if [ ! -f "$packager" ]; then
     packager="$here/../../CXEmulator/packaging/package.cmake"
 fi

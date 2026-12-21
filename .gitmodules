@@ -1,21 +1,24 @@
 [submodule "CXEmulator"]
-	path = CXEmulator
+	path = dep/CXEmulator
 	url = https://github.com/horsicq/CXEmulator.git
-[submodule "xxemul"]
-	path = xxemul
-	url = https://github.com/horsicq/xxemul.git
-[submodule "xxdebugscript"]
-	path = xxdebugscript
-	url = https://github.com/horsicq/xxdebugscript.git
 [submodule "cdisasm"]
-	path = cdisasm
+	path = dep/cdisasm
 	url = https://github.com/horsicq/cdisasm.git
-[submodule "xxfclib"]
-	path = xxfclib
-	url = https://github.com/horsicq/xxfclib.git
 [submodule "xxbyte"]
-	path = xxbyte
+	path = dep/xxbyte
 	url = https://github.com/horsicq/xxbyte.git
+[submodule "xxdebug"]
+	path = dep/xxdebug
+	url = https://github.com/horsicq/xxdebug.git
+[submodule "xxdebugscript"]
+	path = dep/xxdebugscript
+	url = https://github.com/horsicq/xxdebugscript.git
+[submodule "xxemul"]
+	path = dep/xxemul
+	url = https://github.com/horsicq/xxemul.git
+[submodule "xxfclib"]
+	path = dep/xxfclib
+	url = https://github.com/horsicq/xxfclib.git
 [submodule "xxwidgets"]
-	path = xxwidgets
+	path = dep/xxwidgets
 	url = https://github.com/horsicq/xxwidgets.git
