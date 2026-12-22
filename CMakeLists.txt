@@ -2,14 +2,14 @@ cmake_minimum_required(VERSION 3.21)
 project(CXMSDOSEmulator VERSION 0.1.0 LANGUAGES C)
 
 include(CTest)
-set(_cx_frontend_dir "${CMAKE_CURRENT_SOURCE_DIR}/dep/CXEmulator")
+set(_cx_frontend_dir "${CMAKE_CURRENT_SOURCE_DIR}/dep/xxemul")
 if(NOT EXISTS "${_cx_frontend_dir}/cmake/RetroFrontend.cmake")
-    set(_cx_frontend_dir "${CMAKE_CURRENT_SOURCE_DIR}/../CXEmulator")
+    set(_cx_frontend_dir "${CMAKE_CURRENT_SOURCE_DIR}/../_mylibs/xxemul")
 endif()
 set(CX_EMULATOR_DIR "${_cx_frontend_dir}" CACHE PATH "Directory containing the shared CXEmulator front end")
 unset(_cx_frontend_dir)
 include("${CX_EMULATOR_DIR}/cmake/RetroFrontend.cmake")
-cx_retro_frontends(CXMSDOSEmulator src/guest.c)
+cx_retro_frontends(CXMSDOSEmulator dos_guest.c)
 
 include(GNUInstallDirs)
 install(FILES
