@@ -27,3 +27,14 @@ install(FILES
     ${CX_RETRO_LIBRARIES}/xxdebugscript/debugscripts/MSDOS/sfx_Squeeze.ds
     ${CX_RETRO_LIBRARIES}/xxdebugscript/debugscripts/MSDOS/sfx_SWAG.ds
     DESTINATION "${CMAKE_INSTALL_DATADIR}/xxdebugscript/debugscripts/MSDOS")
+
+if(BUILD_TESTING AND TARGET CXMSDOSEmulator)
+    find_program(WCL386_EXECUTABLE wcl386)
+    find_file(DOS4GW_EXECUTABLE NAMES dos4gw.exe DOS4GW.EXE HINTS "$ENV{WATCOM}/binw")
+    if(WCL386_EXECUTABLE AND DOS4GW_EXECUTABLE)
+        add_test(NAME CXMSDOSEmulator.NestedDPMI COMMAND "${CMAKE_COMMAND}"
+            "-DWCL=${WCL386_EXECUTABLE}" "-DDOS4GW=${DOS4GW_EXECUTABLE}"
+            "-DEMULATOR=$<TARGET_FILE:CXMSDOSEmulator>"
+            -P "${CMAKE_CURRENT_SOURCE_DIR}/tests/nested.cmake")
+    endif()
+endif()
